@@ -1,4 +1,4 @@
-\operatorname{tone}\left(264\cdot2^{\frac{\left[k\left[a\right],c\left[a\right]\right]}{12}}\right)
+\operatorname{tone}\left(264\cdot2^{\frac{\left[k\left[a\right]+7,c\left[a\right]+7\right]}{12}}\right)
 
 a=1 1<=a<=179 steps: 1
 
