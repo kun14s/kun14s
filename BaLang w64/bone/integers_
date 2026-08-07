@@ -1,0 +1,19 @@
+#ifndef INTEGERS_
+#define INTEGERS_
+#pragma once
+
+#include <stdexcept
+
+namespace blg {
+    class Int {
+        private:
+        char* val;
+
+        public:
+        Int(const char* new_v) {
+            if ((!new_v) || (*new_v == '\0')) throw std::invalid_argument("MyInt: empty or null string");
+        }
+    };
+};
+
+#endif
